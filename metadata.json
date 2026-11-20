@@ -1,0 +1,6 @@
+{
+  "name": "LC-MS Adduct & Mass Calculator",
+  "description": "Self-contained LC-MS and HRMS adduct, counterion, protecting group, and reverse delta mass calculator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
